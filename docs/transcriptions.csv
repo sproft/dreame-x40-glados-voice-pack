@@ -1,0 +1,515 @@
+id,filename,transcription,no_speech_prob,duration
+0,0.ogg,0,0.474,14.1
+1,1.ogg,Waiting for the network configuration.,0.068,3.0
+2,2.ogg,"Unable to connect to the Wi-Fi network, please check Wi-Fi password and try again later.",0.011,6.0
+3,3.ogg,"Unable to connect to the server, please check your local network and try again later.",0.02,6.0
+4,4.ogg,Robot has exited Network Configuration Mode.,0.112,4.0
+5,5.ogg,Network connected successfully.,0.041,2.0
+6,6.ogg,Network connection failed. Please try again later.,0.072,4.0
+7,7.ogg,Start cleaning.,0.043,2.0
+8,8.ogg,Start spot cleaning.,0.073,2.0
+9,9.ogg,Start scheduled cleaning.,0.074,2.0
+10,10.ogg,Start resuming cleaning.,0.059,2.0
+11,11.ogg,Puzzed,0.285,2.0
+12,12.ogg,Cleaning task completed.,0.176,2.0
+13,13.ogg,Returning to the dock to charge.,0.173,3.0
+14,14.ogg,"Low battery, returning to the dock to charge. Robot will resume working after charging.",0.013,6.4
+17,17.ogg,Please move the robot back to the base station.,0.061,3.0
+18,18.ogg,Charging,0.051,2.0
+19,19.ogg,Please remove the robot from the base station before turning it off.,0.034,4.0
+20,20.ogg,Low battery,0.031,2.0
+21,21.ogg,"Low battery, robot will turn off.",0.043,3.0
+25,25.ogg,"Low battery, unable to carry out the scheduled cleanup.",0.021,4.0
+26,26.ogg,Restoring to factory settings.,0.082,3.0
+27,27.ogg,"Updating, taking about 5 minutes, do not turn off nor start a cleaning task.",0.011,6.0
+28,28.ogg,updated successfully.,0.049,2.0
+29,29.ogg,Update failed. Please try again later.,0.051,3.0
+30,30.ogg,"Positioning, please wait.",0.087,2.0
+31,31.ogg,Positioning failed. Map is invalid. Robot will start a new cleanup.,0.029,6.0
+34,34.ogg,Just been not installed. Please install it.,0.116,4.0
+35,35.ogg,"Main brush error, please check and clean it.",0.047,4.0
+36,36.ogg,"Side brush error, please check and clean it.",0.047,4.0
+37,37.ogg,Right wheel error. Please check and clean it.,0.064,3.0
+38,38.ogg,"Left wheel error, please check and clean it.",0.075,4.0
+39,39.ogg,"Wheels are not in contact with the ground. Please wipe the cliff sensors, reposition the robot, and start it again.",0.022,8.0
+40,40.ogg,The robot is trapped. Please clear the obstacles around it.,0.044,3.5
+41,41.ogg,Wheels are not in contact with the ground. Please reposition the robot and start it again.,0.031,5.8
+42,42.ogg,Please check and clean filter.,0.06,2.0
+43,43.ogg,Bumper error. Please gently tap to see if it rebounds.,0.035,5.0
+44,44.ogg,"Error, please check the user manual or contact customer service.",0.007,5.0
+45,45.ogg,I am here.,0.18,2.0
+46,46.ogg,Robot and phone connected. Please return to app to wait for the result.,0.095,5.0
+47,47.ogg,Start charging.,0.023,2.0
+48,48.ogg,"Low battery, returning to the dock.",0.027,3.0
+50,50.ogg,"Charging error, please clean charging contacts.",0.035,4.0
+52,52.ogg,"Robot tilted, please put it on a level ground to restart.",0.052,5.0
+54,54.ogg,"Positioning succeeded, resuming cleaning.",0.094,3.0
+55,55.ogg,"Positioning succeeded, resuming returning to the dock.",0.079,4.0
+56,56.ogg,Start selected room cleaning.,0.016,2.0
+57,57.ogg,Start zone cleaning.,0.071,2.0
+58,58.ogg,Proceed with cleaning task.,0.02,2.0
+59,59.ogg,Mapping completed. Please remove water tank timely.,0.031,4.0
+61,61.ogg,Start mopping.,0.03,2.0
+62,62.ogg,Start remote control cleaning.,0.045,3.0
+64,64.ogg,"Positioning failed, map is invalid. Robot will return to dock.",0.051,5.0
+65,65.ogg,Resume returning to the dock.,0.086,3.0
+66,66.ogg,"Filter worn out, please replace it timely.",0.02,3.0
+67,67.ogg,Side brush worn out. Please replace it timely.,0.084,4.0
+68,68.ogg,Main brush worn out. Please replace it timely.,0.104,4.0
+71,71.ogg,Please check whether the laser distance sensor has any jammed item.,0.002,4.0
+72,72.ogg,Please check whether LaserDistance sensor cover is jammed.,0.024,4.0
+73,73.ogg,Edge Sensor Error. Please check and clean it.,0.051,4.0
+75,75.ogg,Filter may not be dry or may be blocked.,0.025,3.0
+77,77.ogg,Please start robot in non-carpet area.,0.078,4.0
+81,81.ogg,Carpet sensor error. Please restart the robot or contact customer service.,0.034,6.0
+82,82.ogg,Start mapping.,0.042,2.0
+83,83.ogg,Proceed with mapping.,0.026,2.0
+84,84.ogg,Mapping completed.,0.113,2.0
+85,85.ogg,"Positioning succeeded, proceeding with mapping.",0.055,4.0
+86,86.ogg,"Positioning failed, restarting mapping.",0.035,3.0
+87,87.ogg,"Low battery, returning to the dock.",0.017,3.0
+91,91.ogg,"Clean water tank not installed, please install it.",0.039,2.7
+93,93.ogg,"Low water level in the clean water tank, please add water.",0.011,3.0
+97,97.ogg,Please install the dust collection bag.,0.057,3.0
+102,102.ogg,Dust collection bag full or air duct blocked. Please replace the bag or clean the air duct timely.,0.01,7.2
+105,105.ogg,Start cleaning.,0.019,2.0
+106,106.ogg,Start cleaning mop pads.,0.021,2.0
+107,107.ogg,Start dehydrating mop pads.,0.016,2.0
+108,108.ogg,An error in water level of washboard. Please clean it timely.,0.056,5.0
+109,109.ogg,"Used water tank error, please ensure it installed and empty.",0.009,3.4
+110,110.ogg,Start auto empty.,0.108,2.0
+111,111.ogg,"Mod pads off, please install them before resuming working.",0.026,4.0
+112,112.ogg,Please place the robot in the base station first.,0.083,4.0
+113,113.ogg,"Task completed, please empty the used water tank timely.",0.01,3.4
+114,114.ogg,Mop pads installed.,0.041,1.6
+115,115.ogg,Mott pads removed.,0.063,2.0
+116,116.ogg,"Child Lock on, buttons locked.",0.165,3.0
+117,117.ogg,Shout-lock off. Buttons unlocked.,0.08,3.0
+118,118.ogg,"Buttons locked, press and hold the dock button to unlock.",0.013,4.0
+126,126.ogg,Start cleaning.,0.017,2.0
+127,127.ogg,Start spot cleaning.,0.018,2.0
+128,128.ogg,Start spot mopping.,0.024,2.0
+129,129.ogg,Start scheduled cleaning.,0.01,2.0
+130,130.ogg,Start scheduled mapping.,0.016,2.0
+133,133.ogg,Start selected room cleaning.,0.014,2.0
+134,134.ogg,Start selected room mopping.,0.012,2.0
+135,135.ogg,Start zone cleaning.,0.028,2.0
+136,136.ogg,Start zoned mopping.,0.027,2.0
+137,137.ogg,resume cleaning,0.041,2.0
+138,138.ogg,resume mopping,0.04,2.0
+139,139.ogg,Returning,0.097,2.0
+140,140.ogg,"New Environment Detected, returning to the base station.",0.039,4.0
+142,142.ogg,"Mod pad worn out, please replace it timely.",0.024,4.0
+143,143.ogg,Cleaning completed.,0.056,2.0
+144,144.ogg,Mopping completed.,0.03,2.0
+145,145.ogg,"Positioning successful, resume cleaning.",0.071,3.0
+146,146.ogg,"Positioning successful, resume mapping.",0.045,3.0
+148,148.ogg,Return to the base for self-cleaning.,0.021,2.5
+149,149.ogg,"Unable to reach the specified area, please try to clear obstacles in the path.",0.01,5.0
+150,150.ogg,"Unable to reach the specified area, please try to delete no-go zones in the path.",0.041,6.0
+151,151.ogg,The path is blocked. Please try to clear obstacles around your robot.,0.017,5.0
+152,152.ogg,The path is blocked. Please try to delete no-go zones or move your robot out of this area.,0.033,7.0
+153,153.ogg,Your robot is detected in the No Go Zone. Please move your robot out of this area.,0.048,6.0
+156,156.ogg,The MupPad is not installed.,0.014,2.0
+162,162.ogg,Camera is on.,0.015,2.0
+163,163.ogg,Camera monitoring.,0.039,2.0
+164,164.ogg,Task ends.,0.116,2.0
+166,166.ogg,Please clean the foreign objects tangled in the mop pad.,0.05,4.0
+169,169.ogg,Mod pad drying complete.,0.08,2.0
+171,171.ogg,Intelligent obstacle avoidance function on.,0.026,2.0
+172,172.ogg,Intelligent obstacle avoidance function off.,0.018,2.0
+173,173.ogg,Please replace the silver ion sterilizer.,0.008,2.5
+177,177.ogg,Leaving the base station.,0.043,2.0
+179,179.ogg,Moppad cleaned. The water in the clean water tank is insufficient. Please fill the clean water tank and empty the used water tank.,0.057,10.0
+181,181.ogg,"In sufficient water, please fill the clean water tank.",0.141,4.0
+186,186.ogg,Please check the clean water tank.,0.007,2.0
+187,187.ogg,It will take about 5-10 minutes.,0.11,3.0
+188,188.ogg,Automatic docking engaged.,0.121,2.0
+190,190.ogg,"Okay, start cleaning.",0.008,1.6
+191,191.ogg,"Okay, start vacuuming and mopping.",0.01,2.2
+192,192.ogg,"Okay, start mopping.",0.015,1.6
+193,193.ogg,"Ok, start vacuuming.",0.013,1.6
+194,194.ogg,have been cleaning.,0.029,2.0
+195,195.ogg,"Okay, start to clean the room. Make sure the door is open.",0.008,4.0
+196,196.ogg,"Okay, start to vacuum the floor. Make sure the door is open.",0.007,4.0
+197,197.ogg,"Okay, start to mop the floor. Make sure the door is open.",0.005,3.6
+198,198.ogg,"Okay, start to vacuum and mop the floor. Make sure the door is open.",0.014,4.0
+199,199.ogg,Unable to recognize this room. Please open the app to check the room name.,0.013,4.0
+200,200.ogg,Bye- Spain,0.583,18.0
+201,201.ogg,"Okay, continue working.",0.019,1.5
+202,202.ogg,"Okay, task is ended. Start returning to charge.",0.01,3.3
+203,203.ogg,"Okay, heading back to charge.",0.008,2.0
+204,204.ogg,"Okay, start mapping. Please make sure all doors are open.",0.006,3.5
+205,205.ogg,"Okay, exit the base station.",0.01,2.0
+206,206.ogg,"Okay, I'll try to find you.",0.035,2.0
+207,207.ogg,"Sorry, I can't find you. Please stand within my sight.",0.007,3.2
+208,208.ogg,"Found you, coming to clean now.",0.018,2.0
+209,209.ogg,"Okay, returning to the dock to clean the mop pad.",0.009,2.8
+210,210.ogg,Start mob pads washing.,0.009,2.0
+211,211.ogg,"Sorry, self emptying can only be done when I'm inside the dock.",0.004,4.0
+212,212.ogg,"Okay, start auto emptying.",0.042,2.0
+213,213.ogg,"Sorry, drying can only be done when I'm inside the dock.",0.004,3.0
+214,214.ogg,Drawing in progress.,0.01,2.0
+215,215.ogg,"Okay, start drying.",0.01,1.6
+216,216.ogg,"Sorry, need to install the mop pad first.",0.005,2.6
+217,217.ogg,Maximum suction power reached.,0.013,2.0
+218,218.ogg,minimum suction power reached.,0.031,1.6
+219,219.ogg,Maximum humidity reached.,0.03,1.6
+220,220.ogg,minimum humidity reached.,0.068,1.4
+221,221.ogg,Okay.,0.106,0.5
+222,222.ogg,The suction mode is quiet.,0.013,2.0
+223,223.ogg,The suction mode is standard.,0.005,2.0
+224,224.ogg,The suction mode is strong.,0.005,2.0
+225,225.ogg,The suction mode is turbo.,0.008,2.0
+226,226.ogg,The mop pad is slightly dry.,0.006,2.0
+227,227.ogg,The Moppad is moist.,0.005,2.0
+228,228.ogg,The mop pad is wet.,0.015,2.0
+229,229.ogg,Today is...,0.03,1.0
+230,230.ogg,"Today is February 21, 2022.",0.01,2.8
+231,231.ogg,Today is Monday.,0.018,1.1
+232,232.ogg,Today is Tuesday.,0.01,2.0
+233,233.ogg,Today is Wednesday.,0.02,1.2
+234,234.ogg,today is Thursday.,0.02,1.2
+235,235.ogg,today as Friday,0.018,2.0
+236,236.ogg,Today is Saturday.,0.017,1.2
+237,237.ogg,Today is Sunday.,0.017,1.1
+238,238.ogg,"Okay, the task is passed.",0.007,2.0
+244,244.ogg,Deturgent bottle installed.,0.077,2.0
+245,245.ogg,The number of maps has reached the limit. Please delete a map and try again.,0.007,4.0
+246,246.ogg,I'm here.,0.072,0.6
+247,247.ogg,"Sorry, I can't understand.",0.017,2.0
+248,248.ogg,"Moppad not installed, please install it and try again.",0.015,3.1
+249,249.ogg,"I'm working, please end the current task and retry.",0.003,2.9
+250,250.ogg,"Currently in Mopping Mode now, please switch to vacuuming mode or vacuuming in Mopping Mode first.",0.006,7.0
+251,251.ogg,"Currently in vacuuming mode now, please switch to Mopping mode or vacuuming and Mopping mode first.",0.008,5.0
+252,252.ogg,"finished, exited the customized cleaning mode.",0.011,2.7
+253,253.ogg,Maximum volume reached.,0.025,2.0
+254,254.ogg,minimum volume reached.,0.073,2.0
+255,255.ogg,"Sorry, this task can only be performed when intelligent obstacle avoidance is enabled.",0.008,4.5
+257,257.ogg,Camera monitoring exited.,0.166,2.0
+258,258.ogg,Self-positioned cruising started.,0.049,3.0
+259,259.ogg,"Self-positioned, proceeding to the designated location.",0.033,4.0
+260,260.ogg,"Self-positioned, cruising resumed.",0.179,3.0
+261,261.ogg,"Self-positioned, resume proceeding to the designated location.",0.116,5.0
+262,262.ogg,Self positioning failed.,0.144,2.0
+266,266.ogg,Please replace the detergent.,0.05,2.0
+267,267.ogg,Please clean the sensors.,0.1,2.0
+269,269.ogg,Please try again after the current task is complete.,0.054,4.0
+274,274.ogg,better.,0.428,2.5
+275,275.ogg,"Sorry, this command is not supported. You can open the app for more voice commands.",0.016,4.7
+276,276.ogg,"Sorry, robot isn't performing this task.",0.024,2.4
+277,277.ogg,"Okay, I'm coming to clean up there.",0.029,2.0
+278,278.ogg,"Okay, drying task ended.",0.018,2.0
+279,279.ogg,"Robot is vacuuming, please end the task and try again.",0.006,3.2
+280,280.ogg,Start custom cleaning.,0.006,2.0
+281,281.ogg,The robot is auto emptying. Please try again later.,0.028,4.0
+282,282.ogg,The robot is cleaning the mop pad. Please try again later.,0.007,4.0
+283,283.ogg,The robot is not in the base station. Please try again later.,0.012,4.0
+284,284.ogg,"Okay, I'll end the task and come to clean.",0.009,2.5
+285,285.ogg,Please stay put for a moment while I locate you.,0.017,2.3
+286,286.ogg,"Sorry, please create a map and try again.",0.007,2.3
+287,287.ogg,"Okay, have switched to quiet mode.",0.028,2.0
+288,288.ogg,"Okay, have switched to standard mode.",0.024,2.0
+289,289.ogg,"Okay, have switched to strong mode.",0.019,2.0
+290,290.ogg,"Okay, have switched to Turbo mode.",0.022,2.0
+291,291.ogg,"Okay, have switched to slightly dry mode.",0.009,2.2
+292,292.ogg,"Okay, have switched to wet mode.",0.016,2.0
+293,293.ogg,Calling enabled.,0.077,2.0
+294,294.ogg,Calling disabled.,0.056,2.0
+296,296.ogg,"Use water tank error, please check whether the used water tank is full.",0.011,4.3
+297,297.ogg,"Deturgent bottle installed, if the detergent has never been used, please reset in the app.",0.006,5.4
+298,298.ogg,Start cleaning washboard base.,0.007,2.0
+299,299.ogg,Deturgent bottle and the auto adding module installed.,0.01,3.2
+300,300.ogg,Your robot doesn't support this accessory.,0.018,2.3
+301,301.ogg,I'm charging.,0.014,1.0
+302,302.ogg,I'm working.,0.051,1.0
+303,303.ogg,I'm in a days.,0.033,1.0
+304,304.ogg,Network connected.,0.018,1.0
+305,305.ogg,"Okay, start cleaning washboard base. Please clean it inside with a brush or cloth. After 3 minutes, sewage in the washboard base will be drained.",0.005,8.3
+306,306.ogg,"Sorry, I can't understand. Please configure the network and retry.",0.011,4.0
+307,307.ogg,I'm charging.,0.014,1.0
+308,308.ogg,"Sorry, I didn't catch that. Please wake me up again and retry.",0.017,3.7
+309,309.ogg,"Found you, I'm coming.",0.017,2.0
+310,310.ogg,"Okay, I'm leaving this area right away.",0.011,2.3
+311,311.ogg,Mop pads removed.,0.032,2.0
+312,312.ogg,Usage information of this accessory is unavailable. Please replace it as you need.,0.006,4.8
+313,313.ogg,"Sorry, network is poor. Please move me to an area with a better signal.",0.01,4.5
+314,314.ogg,"Not supported, you can ask me to turn around.",0.019,2.6
+315,315.ogg,Moppad is not in the dock. Please retry after putting it in the dock.,0.028,4.0
+316,316.ogg,There is Moppad in the base station already.,0.001,7.0
+317,317.ogg,"Not supported, the robot is performing the customized cleaning task. Please go to the app to edit.",0.011,6.0
+318,318.ogg,Muffpad has been cleaned.,0.021,2.0
+319,319.ogg,failed to remove mop pads. Please remove the manually.,0.014,3.4
+320,320.ogg,failed to install mop pads. Please install them manually.,0.017,3.5
+321,321.ogg,Start intensive mopping for stains.,0.011,2.0
+322,322.ogg,"Sorry, I can't understand. You can open the app for all available voice commands.",0.011,4.8
+323,323.ogg,"Sorry, I can't understand. You can say, hi, dream, what can you do to learn all my functions?",0.012,6.1
+324,324.ogg,"I'm washing them up, Cadd. Please wake me up after washing is done.",0.016,3.6
+328,328.ogg,"Sorry, please give this command only when I'm cleaning.",0.017,2.8
+329,329.ogg,"Start self-testing, please don't move me away from the base station.",0.065,4.0
+330,330.ogg,Please retry after self test completed.,0.036,2.2
+331,331.ogg,"No error found, please rest assured to use the device.",0.018,3.0
+332,332.ogg,"One error found, please go to the app to see more details.",0.015,3.2
+338,338.ogg,Video call connected.,0.04,1.2
+339,339.ogg,Cardi,0.014,10.0
+340,340.ogg,No response.,0.024,1.0
+341,341.ogg,"Found you. Now start following. You can say, exit to end the following.",0.028,10.0
+342,342.ogg,Where are you? Please stand about 1.5 meters in front of me.,0.008,4.0
+343,343.ogg,"I lost you. You are walking too fast. Please stand about 1.5 meters in front of me, waiting for me to find you again.",0.01,7.0
+344,344.ogg,"Ok, start mopping after vacuuming.",0.01,2.3
+346,346.ogg,Thank you for watching.,0.025,2.0
+349,349.ogg,Ensure that the base station is powered on. Place the robot on it to start activation.,0.007,4.4
+350,350.ogg,Start base station activation.,0.031,2.0
+351,351.ogg,Vase Station activated.,0.037,1.4
+352,352.ogg,Base Station activation failed. Open the app to check the solution.,0.019,3.6
+355,355.ogg,"Low water level, please fill the clean water tank.",0.015,2.7
+356,356.ogg,Fault still exists. The scheduled task has been cancelled.,0.031,3.5
+360,360.ogg,Robot water tank draining,0.024,1.6
+361,361.ogg,Robot water tank drainage completed.,0.034,2.0
+362,362.ogg,Moppad out of place. Robot will perform the vacuuming task instead.,0.011,4.0
+363,363.ogg,"Vacuuming task completed, robot will start mopping.",0.015,3.0
+364,364.ogg,Start setting the video activation code.,0.032,2.2
+365,365.ogg,Live video function has been disabled.,0.01,2.0
+366,366.ogg,"Staying detected, start cleaning.",0.018,2.0
+367,367.ogg,"Okay, start stain cleaning.",0.01,2.0
+368,368.ogg,"Staying detected, I'll clean it after washing them up.",0.04,3.0
+369,369.ogg,"Okay, start spot cleaning.",0.011,2.0
+371,371.ogg,Please remove the washboard.,0.013,1.4
+372,372.ogg,Clean water starts outflowing.,0.022,2.0
+373,373.ogg,"Clean water outflowing process ended. Please wait for 10 seconds, and then clean the base station after the darts are soaked.",0.009,7.0
+374,374.ogg,Please use a brush or cloth to clean the bottom of the base station within 20 seconds. Then the sewage will be pumped out automatically.,0.003,12.6
+375,375.ogg,Please push the derts to the pumping court. The pumping process will last for 30 seconds.,0.032,4.8
+376,376.ogg,"Pumping process ended, please clean the washboard separately and install it back.",0.011,4.0
+377,377.ogg,Unable to configure the network. Please contact customer service.,0.008,4.0
+378,378.ogg,"Run password, fail to connect to the network. Please reconfigure.",0.027,3.9
+379,379.ogg,"No wireless network found, please connect to the 2.4 GHz Wi-Fi band. Try again after placing the robot close to the router.",0.009,7.6
+380,380.ogg,Failed to obtain the IP address. Please check the router settings.,0.006,4.0
+381,381.ogg,Fail to connect to the EMQ server. Please contact customer service.,0.007,4.0
+382,382.ogg,Fail to connect to the network. Please check whether the network works normally.,0.021,4.0
+383,383.ogg,Unable to configure the network. Please contact customer service.,0.008,4.0
+384,384.ogg,No water in the clean water tank of the automatic water supply and drainage device.,0.004,4.0
+385,385.ogg,Start connecting to the network.,0.007,2.0
+388,388.ogg,"Hit an area, please move the robot to the available area and retry.",0.014,3.8
+389,389.ogg,LDS failed to descend. Please check if it is stuck.,0.032,4.0
+390,390.ogg,LDS failed to lift. Please check if it is stuck.,0.043,3.0
+391,391.ogg,Please place me in an open area before starting the task.,0.012,2.8
+392,392.ogg,Adjusting cleaning parameters is not supported in clean genius mode.,0.01,3.5
+396,396.ogg,"Start emptying the water supply and drainage module, which is expected to take 3 minutes.",0.007,10.0
+397,397.ogg,drainage of upper and lower water completed.,0.007,2.0
+398,398.ogg,"Mapping complete, check the map and app and return me to dock.",0.01,3.3
+399,399.ogg,"Test complete, please move me back to dock.",0.019,2.4
+400,400.ogg,"Self-cleaning completed, now move the host to the corresponding floor and flip the start button to continue working.",0.009,6.0
+401,401.ogg,Please move me to dock and start the self-cleaning task.,0.007,2.8
+421,421.ogg,Switch the language successfully.,0.009,2.0
+424,424.ogg,"Positioning failed, please move me to an open area and restart the task.",0.014,4.0
+426,426.ogg,I've slipped and gotten stuck. I'll keep trying to free myself.,0.012,3.2
+433,433.ogg,Start extra cleaning.,0.013,2.0
+434,434.ogg,Extra cleaning completed. Original cleaning task continues.,0.025,4.0
+435,435.ogg,Leaving the current area.,0.006,1.3
+436,436.ogg,Aqui nrluwnvak,0.424,7.6
+437,437.ogg,"Problem solved, tap Start button to resume cleaning.",0.009,3.0
+438,438.ogg,Bumper stuck. Please gently tap the bumper to ensure it rebounds normally.,0.007,7.0
+439,439.ogg,"LDS cover stuck, please gently tap its flexible area to ensure rebound normally.",0.012,7.0
+440,440.ogg,"Robots wheel suspended, please move it to an open area and restart the task.",0.013,4.0
+441,441.ogg,"main brush entangled, please remove and clean it before reinstalling.",0.016,3.6
+442,442.ogg,"Side brush entangled, please remove and clean it before reinstalling.",0.029,4.0
+443,443.ogg,"main wheels entangled, please clean them.",0.011,2.2
+444,444.ogg,Please place the robot in an open area before starting the task.,0.006,7.0
+445,445.ogg,"Mop has fallen off, please find it around robot and reinstall it.",0.012,4.0
+446,446.ogg,"Mop holder entangled, please remove and clean it.",0.032,2.6
+447,447.ogg,"Doc is not powered on, please check and put robot back to charge.",0.02,3.4
+448,448.ogg,"Used water tank is not installed, please install it before starting the task.",0.005,4.0
+449,449.ogg,"Unable to start tasks on carpets, please move robot to hard floor and restart the task.",0.005,7.0
+450,450.ogg,"Unable to start tasks in No Go Zone, please move robot to other areas and restart the task.",0.006,7.0
+451,451.ogg,"Unable to start tasks in hidden area, please move robot to other areas and restart the task.",0.005,5.0
+452,452.ogg,"Carpet sensor error, please turn over robot, wipe the white round hole on the bottom and restart robot.",0.01,7.0
+453,453.ogg,"Edge sensor error, please wipe robots right side and restart the task.",0.012,4.0
+454,454.ogg,"insufficient water in the clean water tank, please fill it with clean water timely.",0.008,4.0
+455,455.ogg,Clean water tank is not in the right place. Please reinstall it.,0.014,4.0
+456,456.ogg,"Use water tank full or not installed, please check.",0.011,2.8
+457,457.ogg,"Use water tank full or not installed, please check.",0.01,2.8
+458,458.ogg,"Dustbag is not in the right place, please check and install it.",0.008,3.1
+459,459.ogg,"Mob holder is not in the right place, please check and install it.",0.008,4.0
+460,460.ogg,"Used water tank the odorizer is worn out, please replace it timely.",0.007,4.0
+463,463.ogg,Welcome to use Dream Robot. Please open robots cover and scan QR code to download Dream Home app to view more operations.,0.007,7.0
+464,464.ogg,"To complete subsequent tasks smoothly, place robot back into dock before starting tasks. When hearing, start charging, it means the installation is in place.",0.003,9.8
+465,465.ogg,"Place robot back into dock before starting tasks. When hearing, start charging, it means the installation is in place.",0.009,7.6
+466,466.ogg,Please open room doors to be cleaned and clean up objects on the ground.,0.012,4.0
+467,467.ogg,"Please place robot back into dock, then restart mapping.",0.008,4.0
+468,468.ogg,Please confirm map details in the app.,0.006,2.0
+478,478.ogg,"After completing mop washing, robot will resume cleaning task.",0.005,4.0
+479,479.ogg,"Already, restart your task.",0.01,2.0
+480,480.ogg,Add enough water in the clean water tank for subsequent tasks.,0.003,3.3
+481,481.ogg,Start emptying the vacuum cleaner.,0.015,2.0
+482,482.ogg,Vacuum cleaner is being emptied. Robot emptying will be done later.,0.012,4.0
+483,483.ogg,Vacuum cleaner is being emptied. Mop washing will be done later.,0.008,4.0
+484,484.ogg,Vacuum cleaner is being emptied. Robot vacuuming will be done later.,0.012,4.0
+485,485.ogg,"Robot is being emptied, vacuum cleaner will be emptied later.",0.026,3.5
+486,486.ogg,Mop washing is in process. Vacuum cleaner will be emptied later.,0.012,4.0
+487,487.ogg,Please ensure I am in the dock.,0.007,2.0
+488,488.ogg,,0,0
+489,489.ogg,"Currently in clean genius mode, please tell me to end the task and try again.",0.004,4.0
+490,490.ogg,"Okay, enter Customize Cleaning Mode, start mopping.",0.01,3.3
+491,491.ogg,"Okay, enter Customize Cleaning Mode, start vacuuming.",0.011,4.0
+492,492.ogg,"Okay, start to clean the living room. Make sure the door is open.",0.009,4.0
+493,493.ogg,"Okay, start to clean the bedroom. Make sure the door is open.",0.007,3.5
+494,494.ogg,"Okay, start to clean the master room. Make sure the door is open.",0.005,3.7
+495,495.ogg,"Okay, start to clean the guest room. Make sure the door is open.",0.006,4.0
+496,496.ogg,"Okay, start to clean the study. Make sure the door is open.",0.004,3.4
+497,497.ogg,"Okay, start to clean the kitchen. Make sure the door is open.",0.004,3.5
+498,498.ogg,"Okay, start to clean the dining room. Make sure the door is open.",0.006,3.8
+499,499.ogg,"Okay, start to clean the bathroom. Make sure the door is open.",0.006,3.6
+500,500.ogg,"Okay, start to clean the balcony. Make sure the door is open.",0.006,3.6
+501,501.ogg,"Okay, start to clean the hallway. Make sure the door is open.",0.005,3.5
+502,502.ogg,"Okay, start to clean the utility room. Make sure the door is open.",0.008,3.8
+503,503.ogg,"Okay, start to clean the closet. Make sure the door is open.",0.006,3.5
+504,504.ogg,"Okay, start to clean the drawing room. Make sure the door is open.",0.007,4.0
+505,505.ogg,"Okay, start to clean the office. Make sure the door is open.",0.006,3.5
+506,506.ogg,"Okay, start to clean the gym. Make sure the door is open.",0.005,3.4
+507,507.ogg,"Okay, start to clean the recreation area. Make sure the door is open.",0.008,4.0
+508,508.ogg,"Ok, I've turned up the volume.",0.016,2.0
+509,509.ogg,"Okay, I've turned down the volume.",0.02,2.0
+510,510.ogg,"Okay, I've ended the work.",0.023,2.0
+511,511.ogg,"Sorry, I am not performing a task now.",0.007,2.2
+512,512.ogg,Map doesn't include pet furniture yet. Please add it in the app.,0.011,4.0
+513,513.ogg,"Okay, heading to clean around the pet furniture.",0.019,2.5
+515,515.ogg,"Excuse me, could you please lift your feet so I can clean this area?",0.016,4.0
+516,516.ogg,Start finding pets.,0.013,2.0
+517,517.ogg,"Find your pets successfully, start returning to charge.",0.014,4.0
+518,518.ogg,"No pets found, start returning to charge.",0.022,2.6
+522,522.ogg,What issue would you like to report?,0.014,2.0
+523,523.ogg,Could you please describe the issue in more detail?,0.016,2.0
+524,524.ogg,Please take me to the area where the issue occurred.,0.009,2.0
+525,525.ogg,"Please wait, I'm analyzing.",0.013,2.0
+526,526.ogg,Battery level is 100%.,0.007,2.0
+527,527.ogg,Battery level is 99%.,0.009,2.0
+528,528.ogg,Battery level is 98%.,0.013,2.0
+529,529.ogg,Battery level is 97%.,0.01,2.0
+530,530.ogg,Battery level is 96%.,0.01,2.0
+531,531.ogg,Battery level is 95%.,0.012,2.0
+532,532.ogg,Battery level is 94%.,0.01,2.0
+533,533.ogg,Battery level is 93%.,0.013,2.0
+534,534.ogg,Battery level is 92%.,0.013,2.0
+535,535.ogg,Battery level is 91%.,0.009,2.0
+536,536.ogg,Battery level is 90%.,0.01,2.0
+537,537.ogg,Battery level is 89%.,0.012,2.0
+538,538.ogg,Battery level is 88%.,0.01,2.0
+539,539.ogg,Battery level is 87%.,0.009,2.0
+540,540.ogg,Battery level is 86%.,0.01,2.0
+541,541.ogg,Battery level is 85%.,0.011,2.0
+542,542.ogg,Battery level is 84%.,0.015,2.0
+543,543.ogg,Battery level is 83%.,0.013,2.0
+544,544.ogg,Battery level is 82%.,0.007,2.0
+545,545.ogg,Battery level is 81%.,0.008,2.0
+546,546.ogg,Battery level is 80%.,0.008,1.6
+547,547.ogg,Battery level is 79%.,0.01,2.0
+548,548.ogg,Battery level is 78%.,0.011,2.0
+549,549.ogg,Battery level is 77%.,0.008,2.0
+550,550.ogg,Battery level is 76%.,0.012,2.0
+551,551.ogg,Battery level is 75%.,0.008,2.0
+552,552.ogg,Battery level is 74%.,0.01,2.0
+553,553.ogg,Battery level is 73%.,0.013,2.0
+554,554.ogg,Battery level is 72%.,0.013,2.0
+555,555.ogg,Battery level is 71%.,0.014,2.0
+556,556.ogg,Battery level is 70%.,0.01,2.0
+557,557.ogg,Battery level is 69%.,0.007,2.0
+558,558.ogg,Battery level is 68%.,0.008,2.0
+559,559.ogg,Battery level is 67%.,0.008,2.0
+560,560.ogg,Battery level is 66%.,0.009,2.0
+561,561.ogg,Battery level is 65%.,0.009,2.0
+562,562.ogg,Battery level is 64%.,0.007,2.0
+563,563.ogg,Battery level is 63%.,0.009,2.0
+564,564.ogg,Battery level is 62%.,0.007,2.0
+565,565.ogg,Battery level is 61%.,0.01,2.0
+566,566.ogg,Battery level is 60%.,0.007,10.0
+567,567.ogg,Battery level is 59%.,0.011,2.0
+568,568.ogg,Battery level is 58%.,0.012,2.0
+569,569.ogg,Battery level is 57%.,0.009,2.0
+570,570.ogg,Battery level is 56%.,0.014,2.0
+571,571.ogg,Battery level is 55%.,0.011,2.0
+572,572.ogg,Battery level is 54%.,0.009,2.0
+573,573.ogg,Battery level is 53%.,0.012,2.0
+574,574.ogg,Battery level is 52%.,0.006,2.0
+575,575.ogg,Battery level is 51%.,0.012,2.0
+576,576.ogg,Battery level is 50%.,0.015,2.0
+577,577.ogg,Battery level is 49%.,0.009,2.0
+578,578.ogg,Battery level is 48%.,0.015,2.0
+579,579.ogg,Battery level is 47%.,0.013,2.0
+580,580.ogg,Battery level is 46%.,0.016,2.0
+581,581.ogg,Battery level is 45%.,0.012,2.0
+582,582.ogg,Battery level is 44%.,0.009,2.0
+583,583.ogg,Battery level is 43%.,0.015,2.0
+584,584.ogg,Battery level is 42%.,0.01,2.0
+585,585.ogg,Battery level is 41%.,0.01,2.0
+586,586.ogg,Battery level is 40%.,0.009,1.6
+587,587.ogg,Battery level is 39%.,0.012,2.0
+588,588.ogg,Battery level is 38%.,0.012,2.0
+589,589.ogg,Battery level is 37%.,0.014,2.0
+590,590.ogg,Battery level is 36%.,0.009,2.0
+591,591.ogg,Battery level is 35%.,0.011,2.0
+592,592.ogg,Battery level is 34%.,0.01,2.0
+593,593.ogg,Battery level is 33%.,0.012,2.0
+594,594.ogg,Battery level is 32%.,0.012,2.0
+595,595.ogg,Battery level is 31%.,0.01,2.0
+596,596.ogg,Battery level is 30%.,0.009,2.0
+597,597.ogg,Battery level is 29%.,0.006,2.0
+598,598.ogg,Battery level is 28%.,0.01,2.0
+599,599.ogg,Battery level is 27%.,0.014,2.0
+600,600.ogg,Battery level is 26%.,0.008,2.0
+601,601.ogg,Battery level is 25%.,0.007,2.0
+602,602.ogg,Battery level is 24%.,0.01,2.0
+603,603.ogg,Battery level is 23%.,0.012,2.0
+604,604.ogg,Battery level is 22%.,0.013,2.0
+605,605.ogg,Battery level is 21%.,0.006,2.0
+606,606.ogg,Battery level is 20%.,0.01,2.0
+607,607.ogg,Battery level is 19%.,0.006,2.0
+608,608.ogg,Battery level is 18%.,0.009,2.0
+609,609.ogg,Battery level is 17%.,0.008,7.0
+610,610.ogg,Battery level is 16%.,0.007,2.0
+611,611.ogg,Battery level is 15%.,0.013,2.0
+612,612.ogg,Battery level is 14%.,0.009,2.0
+613,613.ogg,Battery level is 13%.,0.01,2.0
+614,614.ogg,Battery level is 12%.,0.011,2.0
+615,615.ogg,Battery level is 11%.,0.011,2.0
+616,616.ogg,Battery level is 10%.,0.004,2.0
+617,617.ogg,Battery level is 9%.,0.004,2.0
+618,618.ogg,Battery level is 8%.,0.006,1.6
+619,619.ogg,Battery level is 7%.,0.011,2.0
+620,620.ogg,Battery level is 6%.,0.006,2.0
+621,621.ogg,Battery level is 5%.,0.009,2.0
+622,622.ogg,Battery level is 4%.,0.007,2.0
+623,623.ogg,Battery level is 3%.,0.008,2.0
+624,624.ogg,Battery level is 2%.,0.005,1.6
+625,625.ogg,Battery level is 1%.,0.004,2.0
+626,626.ogg,Battery level is 0%.,0.006,2.0
+630,630.ogg,"Welcome to use MOVA, robot. Please open robots cover and scan QR code to download app to view more operations.",0.016,7.0
+632,632.ogg,Built and voice assistant language switching takes approximately 30 seconds.,0.009,4.0
+633,633.ogg,"Language switch failed, please go to the Settings page to reset.",0.009,7.0
+636,636.ogg,"The mop is dirty, please move robot to the dock for automatic mop washing.",0.017,4.0
+638,638.ogg,resuming auto empty.,0.032,2.0
+639,639.ogg,Please install the washboard filter.,0.016,2.0
+641,641.ogg,"Already, say to robot, hey MOVA, start cleaning.",0.026,3.7
+642,642.ogg,"Saita robot, HEMOVA, increase suction",0.07,3.0
+643,643.ogg,"Saita robot, Hey MOVA, increase water level",0.068,3.2
+644,644.ogg,say to robot hey MOVA start vacuuming and mopping later to switch modes,0.039,6.0
+645,645.ogg,say to robot hey mova start mopping later to switch modes,0.05,4.0
+646,646.ogg,"say to robot, hey MOVA, come here and clean, later to activate spot cleaning.",0.031,6.0
+647,647.ogg,say to robot hey MOVA. Start mopping after vacuuming later to switch modes.,0.034,8.0
+648,648.ogg,"say to robot, hey MOVA. Start cleaning, later to activate global cleaning.",0.074,7.6
+658,658.ogg,"Scale inhibitor has expired, please replace it in time.",0.024,3.2
+659,659.ogg,"Sorry, I didn't understand. You can say hey, MOVA, what skills do you have to learn about all my abilities?",0.006,8.3
+661,661.ogg,"Start cleaning washboard base, it will take about 45 to 60 seconds.",0.026,4.5
+662,662.ogg,Start making electrolyzed water to clean them up.,0.015,2.5
+663,663.ogg,"Abnormal water level detected in the washboard. Please clean the washboard filter and washboard filter groove, then restart the task.",0.019,7.6
+673,673.ogg,Clearance legs may be entangled. Please clean them before starting the tasks.,0.014,4.0
+677,677.ogg,"Unable to reach the specified area, please remove the no-go zones or impassable thresholds on the path.",0.008,6.0
+678,678.ogg,"Cleaning path is blocked, please remove the no-go zones or impassable thresholds in the map, or move robot out of the area.",0.018,6.7
+679,679.ogg,Robot is blocked in a no-go zone or impassable threshold area. Please move it out of the area.,0.01,5.4
+680,680.ogg,Robot will map the area before cleaning.,0.013,2.0
+681,681.ogg,"Okay, I'll continue cleaning.",0.012,2.0
+684,684.ogg,Hey!,0.254,0.8
+685,685.ogg,Buh! Buh!,0.536,2.0
+686,686.ogg,,0,0
+687,687.ogg,SP THE NATION,0.461,2.7
+688,688.ogg,"Turns out this whole area, Reese's ocean, rampant",0.478,13.4
+694,694.ogg,"say to robot, hey MOVA, start cleaning.",0.041,2.8
